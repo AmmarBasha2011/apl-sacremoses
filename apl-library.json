@@ -1,0 +1,20 @@
+{
+  "name": "sacremoses",
+  "package": "sacremoses",
+  "version": "1.0.0",
+  "title": "مكتبة sacremoses — مكتبة sacremoses للغة APL للغة APL",
+  "description": "مكتبة sacremoses للغة APL. كلمات عربية للغة APL تلف حزمة sacremoses.",
+  "entry": "sacremoses_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sacremoses"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sacremoses"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sacremoses"
+}
